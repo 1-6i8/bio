@@ -46,11 +46,7 @@ button {
     width: 100px;
     
 }
-                            
-#myBtn {
-    width: 250px;
-}
-
+                        
 .myCat {
     display: flex;
     align-items: center;
@@ -58,10 +54,19 @@ button {
 }
 
 .myCat button{
+    font-size: 25px;
     margin-top: 10px;
+    width: 200px;
+    height: 50px;
+    background-color: hsl(0, 0%, 90%);
+    border: solid hsl(0, 0%, 85%);
+    cursor: pointer;
 }
-
+.myCat button:hover{
+    background-color: hsl(0, 0%, 70%);
+}
 .myCat img{
     height: 350px;
-    border: solid 2px tomato;
+    border: solid 2px hsl(210, 100%, 70%);
+    cursor: pointer;
 }
