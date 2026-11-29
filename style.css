@@ -1,6 +1,6 @@
 
 body {
-    background-color: rgb(250, 240, 240);
+    background-color: hsl(200, 50%, 75%);
     color: rgb(0, 0, 0);
     font-family: system-ui;
 }
@@ -40,15 +40,28 @@ button {
     font-size: 12px;
 }
 
-#outline {
-    margin-left: 30px;
-    margin-bottom: 10px;
-    font-size: 25px;
-    text-decoration: none;
-    color: rgb(50, 41, 216);
+#outline img{
+    margin-left: 10px;
+    margin-bottom: 30px;
+    width: 100px;
+    
+}
+                            
+#myBtn {
+    width: 250px;
 }
 
-#outline:hover{
-    color: rgb(15, 8, 149);
-    text-decoration:underline;
-}                                       
+.myCat {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.myCat button{
+    margin-top: 10px;
+}
+
+.myCat img{
+    height: 350px;
+    border: solid 2px tomato;
+}
